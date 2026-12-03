@@ -1,5 +1,6 @@
 **/*.txt
 **/*.csv
+**/*.DS_Store
 
 2024advent/*/*
 !2024advent/*/*.ml
